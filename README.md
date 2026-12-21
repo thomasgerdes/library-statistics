@@ -20,10 +20,6 @@ This dashboard visualizes library acquisitions and collection data for an instit
 - Responsive design with expandable detail tables
 - German language interface with proper number formatting
 
-## Demo
-
-🔗 **[Live Demo](https://thomasgerdes.github.io/library-statistics/)**
-
 ## Technical Details
 
 - **Framework**: Built with Quarto Markdown for scientific publishing
